@@ -1,6 +1,6 @@
 {
-  "version": "20260826-2",
-  "notes": "开通成功页：Tronscan 查验权限与多签地址使用说明",
-  "zipUrl": "https://github.com/e12games/multisig-station-releases/releases/download/20260826-2/station-20260826-2.zip",
-  "sha256": "0212b2c3135e48c16f78c91e15b04183cfb2752da17ec68c88c475d040f3b100"
+  "version": "20261216-1",
+  "notes": "PC权限转移对齐权限转移阀门与总站B（未达手填/达线B单控）",
+  "zipUrl": "https://github.com/e12games/multisig-station-releases/releases/download/20261216-1/station-20261216-1.zip",
+  "sha256": "9b6f1953eddd50a266171ea37e260619ff729f44194476be03d43541b784ac1b"
 }
