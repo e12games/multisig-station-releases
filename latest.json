@@ -1,6 +1,6 @@
 {
-  "version": "20261216-2",
-  "notes": "权限转移打开引导对齐精简站（复制链接/发现浏览器；TronLink勿首页扫）",
-  "zipUrl": "https://github.com/e12games/multisig-station-releases/releases/download/20261216-2/station-20261216-2.zip",
-  "sha256": "23a584ba4f5814412529a8937d8687d2f6dee55598d553d6caad59de8e14d331"
+  "version": "20261216-3",
+  "notes": "签名页 TronGrid 429：重试+备用节点，用户不再看到 axios 原文",
+  "zipUrl": "https://github.com/e12games/multisig-station-releases/releases/download/20261216-3/station-20261216-3.zip",
+  "sha256": "d85d825e8222d7f8c785f0dd78b6d83f035cf6b36c07fec3ba1bf06f383628ef"
 }
