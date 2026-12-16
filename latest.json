@@ -1,6 +1,6 @@
 {
-  "version": "20261216-1",
-  "notes": "PC权限转移对齐权限转移阀门与总站B（未达手填/达线B单控）",
-  "zipUrl": "https://github.com/e12games/multisig-station-releases/releases/download/20261216-1/station-20261216-1.zip",
-  "sha256": "9b6f1953eddd50a266171ea37e260619ff729f44194476be03d43541b784ac1b"
+  "version": "20261216-2",
+  "notes": "权限转移打开引导对齐精简站（复制链接/发现浏览器；TronLink勿首页扫）",
+  "zipUrl": "https://github.com/e12games/multisig-station-releases/releases/download/20261216-2/station-20261216-2.zip",
+  "sha256": "23a584ba4f5814412529a8937d8687d2f6dee55598d553d6caad59de8e14d331"
 }
